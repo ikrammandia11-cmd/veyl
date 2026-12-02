@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #111116;
+    color: #e9e0d4;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #111116;
+    color: #e9e0d4;
+    font-family: var(--font-jakarta), system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #393044;
+    color: #e9e0d4;
+  }
+}
+
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(119, 100, 82, 0.08),
+    rgba(119, 100, 82, 0.55),
+    rgba(119, 100, 82, 0.08)
+  );
+}
